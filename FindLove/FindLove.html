@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valentine's Day Game</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <link rel="icon" type="images/png" href="/search.png" />
+  </head>
+  <body>
+    <!-- Game Area -->
+    <div class="game-container">
+      <audio id="background-audio" autoplay loop>
+        <source src="Sway.mp3" type="audio/mp3" />
+        Your browser does not support the audio element.
+      </audio>
+      <h1>Find the Love 💕</h1>
+      <p class="instructions">
+        Move your cursor to reveal hidden hearts and answer the questions!
+      </p>
+      <p class="counter">
+        Found: <span id="found-count">0</span>/5 | Points:
+        <span id="points-count">0</span>/5
+      </p>
+      <div class="icons-container" id="icons-container"></div>
+    </div>
+
+    <!-- Victory Screen -->
+    <div class="victory-screen" id="victory-screen">
+      <div class="victory-content">
+        <h1 class="victory-title">You Found Them All! 💕</h1>
+        <p class="victory-message">Get ready for something special...</p>
+        <img
+          id="victory-gif"
+          src="https://www.gif-vif.com/trending/koala-love.gif"
+          alt="Celebration"
+          class="victory-gif"
+        />
+        <p class="dinner-teaser">
+          Buckle up for a romantic dinner on February 14th 🌹✨
+        </p>
+      </div>
+    </div>
+
+    <!-- Reveal Circle Cursor -->
+    <div class="cursor" id="cursor"></div>
+
+    <!-- Question Modal -->
+    <div class="question-modal" id="question-modal">
+      <div class="question-content">
+        <h2 id="question-text"></h2>
+        <div class="answer-options" id="answer-options"></div>
+      </div>
+    </div>
+
+    <script type="text/javascript" src="script.js"></script>
+  </body>
+</html>
